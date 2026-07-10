@@ -1,0 +1,69 @@
+{
+  "generado": "2026-07-08T15:00:46.354946",
+  "recomendaciones": [
+    {
+      "prioridad": "ALTA",
+      "titulo": "Latencia elevada",
+      "descripcion": "Latencia de 5335.2ms sobre objetivo de 3000ms",
+      "acciones": [
+        "Optimizar la generacion de embeddings",
+        "Reducir el numero de tokens en el prompt",
+        "Implementar busqueda paralela"
+      ]
+    },
+    {
+      "prioridad": "ALTA",
+      "titulo": "Precision mejorable",
+      "descripcion": "Precision de 47% bajo objetivo de 80%",
+      "acciones": [
+        "Revisar estrategia de chunking del reglamento",
+        "Mejorar el prompt del agente para forzar citas",
+        "Agregar ejemplos few-shot en el prompt",
+        "Aumentar K_FAISS para recuperar mas contexto"
+      ]
+    },
+    {
+      "prioridad": "MEDIA",
+      "titulo": "Consistencia mejorable",
+      "descripcion": "Consistencia de 52% bajo objetivo de 90%",
+      "acciones": [
+        "Mejorar la recuperacion de contexto con mejor chunking",
+        "Agregar validaciones en el prompt para evitar alucinaciones",
+        "Implementar verificacion de fuentes en la respuesta",
+        "Reducir la temperatura del modelo"
+      ]
+    },
+    {
+      "prioridad": "BAJA",
+      "titulo": "Persistencia de memoria entre sesiones",
+      "descripcion": "La memoria se pierde al cerrar el sistema, limitando la continuidad",
+      "acciones": [
+        "Implementar SQLite para persistencia",
+        "Guardar historial entre sesiones en archivo JSON",
+        "Permitir cargar sesiones previas"
+      ]
+    },
+    {
+      "prioridad": "MEDIA",
+      "titulo": "Activar LangSmith para observabilidad profesional",
+      "descripcion": "LangSmith proporciona trazabilidad en la nube con dashboards y metricas avanzadas",
+      "acciones": [
+        "Crear cuenta en https://smith.langchain.com",
+        "Exportar LANGSMITH_API_KEY",
+        "Ver trazas en la web de LangSmith",
+        "Configurar evaluadores automaticos"
+      ]
+    },
+    {
+      "prioridad": "BAJA",
+      "titulo": "Escalabilidad y sostenibilidad",
+      "descripcion": "El sistema puede escalar para multiples documentos y usuarios",
+      "acciones": [
+        "Extender a multiples documentos (otros instructivos)",
+        "Implementar contenedores Docker para despliegue",
+        "Monitoreo continuo de tokens para optimizacion de costos",
+        "Agregar herramienta de busqueda web como fallback"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "total": 5,
+  "errores": 0,
+  "tasa_error": 0.0,
+  "latencia_promedio": 5335.2,
+  "latencia_max": 7336.1,
+  "latencia_min": 3330.7,
+  "precision": 0.47,
+  "consistencia": 0.52,
+  "tokens_promedio": 139,
+  "tipos": {
+    "TITULACION": 1,
+    "GENERAL": 1,
+    "ELIMINACION": 1,
+    "EVALUACION": 2
+  },
+  "cuello_botella": null,
+  "anomalias": [
+    {
+      "tipo": "CONSISTENCIA_BAJA",
+      "trace_id": "ddbc258d",
+      "valor": 0.4,
+      "descripcion": "Consistencia de 40% - Posible alucinacion detectada"
+    },
+    {
+      "tipo": "PRECISION_BAJA",
+      "trace_id": "3dcb3c1e",
+      "valor": 0.3333333333333333,
+      "descripcion": "Precision de 33% - Respuesta sin referencias al reglamento"
+    },
+    {
+      "tipo": "CONSISTENCIA_BAJA",
+      "trace_id": "3dcb3c1e",
+      "valor": 0.4,
+      "descripcion": "Consistencia de 40% - Posible alucinacion detectada"
+    },
+    {
+      "tipo": "LATENCIA_EXTREMA",
+      "trace_id": "8df0ea8d",
+      "valor": 7336.1,
+      "descripcion": "Latencia de 7336.1ms supera umbral critico de 6000ms"
+    },
+    {
+      "tipo": "PRECISION_BAJA",
+      "trace_id": "8df0ea8d",
+      "valor": 0.3333333333333333,
+      "descripcion": "Precision de 33% - Respuesta sin referencias al reglamento"
+    },
+    {
+      "tipo": "CONSISTENCIA_BAJA",
+      "trace_id": "8df0ea8d",
+      "valor": 0.4,
+      "descripcion": "Consistencia de 40% - Posible alucinacion detectada"
+    },
+    {
+      "tipo": "LATENCIA_EXTREMA",
+      "trace_id": "ed893b6c",
+      "valor": 6010.5,
+      "descripcion": "Latencia de 6010.5ms supera umbral critico de 6000ms"
+    },
+    {
+      "tipo": "PRECISION_BAJA",
+      "trace_id": "ed893b6c",
+      "valor": 0.0,
+      "descripcion": "Precision de 0% - Respuesta sin referencias al reglamento"
+    },
+    {
+      "tipo": "CONSISTENCIA_BAJA",
+      "trace_id": "ed893b6c",
+      "valor": 0.4,
+      "descripcion": "Consistencia de 40% - Posible alucinacion detectada"
+    }
+  ],
+  "herramientas": {},
+  "langsmith_activo": false
+}

@@ -1,0 +1,47 @@
+# ============================================================
+# requirements.txt - Reglamento Observer
+# ISY0101 - Ingenieria de Soluciones con IA | Duoc UC
+# Autor: Jaime Delgadillo Lopez
+# Fecha: Julio 2026
+# ============================================================
+# Este archivo contiene todas las dependencias necesarias
+# para ejecutar el sistema Reglamento Observer.
+# 
+# Instalacion: pip install -r requirements.txt
+# ============================================================
+
+# ============================================================
+# LANGCHAIN - Framework principal de agentes
+# ============================================================
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.1.0
+langchain-classic>=0.1.0
+
+# ============================================================
+# EMBEDDINGS Y VECTORES
+# ============================================================
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+numpy>=1.24.0
+
+# ============================================================
+# PROCESAMIENTO DE PDF
+# ============================================================
+pdfplumber>=0.10.0
+
+# ============================================================
+# VISUALIZACION Y ANALISIS
+# ============================================================
+pandas>=2.0.0
+plotly>=5.14.0
+
+# ============================================================
+# OBSERVABILIDAD (OPCIONAL)
+# ============================================================
+langsmith>=0.1.0
+
+# ============================================================
+# UTILIDADES
+# ============================================================
+streamlit>=1.28.0  # Opcional para dashboard
